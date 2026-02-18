@@ -1,0 +1,4 @@
+
+import SwiftUI
+
+LiquidGlassShotApp.main()

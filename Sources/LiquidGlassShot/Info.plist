@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>LiquidGlassShot</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.liquidglassshot.app</string>
+	<key>CFBundleName</key>
+	<string>LiquidGlassShot</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>NSScreenCaptureDescription</key>
+	<string>LiquidGlassShot needs access to record your screen to capture screenshots.</string>
+	<key>NSSystemAdministrationUsageDescription</key>
+	<string>LiquidGlassShot needs this permission to capture the screen.</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>

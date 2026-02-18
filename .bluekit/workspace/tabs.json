@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "bluekit.tabs.v2",
+  "updatedAt": "2026-02-17T23:51:05.148Z",
+  "activeContext": "project:8520adbe-be3a-4a28-9b27-67b0b477e4fa",
+  "contexts": {
+    "project:8520adbe-be3a-4a28-9b27-67b0b477e4fa": {
+      "activeTabId": "tab_b9454a77",
+      "tabs": [
+        {
+          "id": "tab_b9454a77",
+          "type": "plan",
+          "title": "Customization",
+          "icon": "plan",
+          "resource": {
+            "path": "/Users/stephanchiorean/Documents/projects/Screenshot/.bluekit/plans/customization",
+            "projectId": "8520adbe-be3a-4a28-9b27-67b0b477e4fa",
+            "view": "plans",
+            "planId": "5eed7704-5757-433e-b157-cc7a5ded399b"
+          },
+          "view": {},
+          "pinned": false,
+          "dirty": false,
+          "closable": true,
+          "openedAt": "2026-02-15T02:05:23.478Z"
+        },
+        {
+          "id": "tab_42b04410",
+          "type": "file",
+          "title": "README.md",
+          "icon": "file",
+          "resource": {
+            "path": "/Users/stephanchiorean/Documents/projects/Screenshot/.bluekit/project/setup/README.md",
+            "projectId": "8520adbe-be3a-4a28-9b27-67b0b477e4fa",
+            "view": "file"
+          },
+          "view": {},
+          "pinned": false,
+          "dirty": false,
+          "closable": true,
+          "openedAt": "2026-02-15T02:52:32.136Z"
+        }
+      ]
+    }
+  }
+}
